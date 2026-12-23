@@ -2,10 +2,6 @@
 
 High-performance lattice simulation for finite-temperature scalar field theory, studying first-order cosmological phase transitions, false vacuum decay, bubble nucleation, and topological defect formation (cosmic strings).
 
-## Note on AI-Assisted Development
-
-Most of the code in this repository was written or substantially aided by AI (Claude / Cursor), including this readme file. This is shared intentionally -- I encourage students to leverage AI tools for scientific computing. AI is excellent at accelerating boilerplate, optimization, and visualization work, letting you focus on the physics. That said, always verify the physics and numerics yourself. Use AI as a collaborator, not a black box.
-
 ## Physics Overview
 
 This framework solves the real-time classical field equations on a 2D or 3D lattice, coupled to a thermal bath via stochastic Langevin dynamics. The physical setup is a scalar field theory with a finite-temperature effective potential that exhibits a first-order phase transition.
